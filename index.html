@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Экран Уведомлений</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="screen notifications-screen">
+      <header class="header">
+        <div class="status-bar">
+          <span>9:41</span>
+          <div class="status-icons">
+            <img src="./img/Mobile.png" alt="" />
+            <img src="./img/Wifi.png" alt="" />
+            <img src="./img/Battery.png" />
+          </div>
+        </div>
+        <div class="top-nav notifications-top-nav">
+          <a href="#" class="back-arrow"><i></i></a>
+          <h2>Notifications</h2>
+          <button class="mark-all-read">
+            <img src="./img/Button.png" alt="" />
+          </button>
+        </div>
+      </header>
+
+      <nav class="notifications-filter-tabs">
+        <button class="filter-tab active">All</button>
+        <button class="filter-tab">Payments</button>
+        <button class="filter-tab">System</button>
+        <button class="filter-tab">Delivery</button>
+        <button class="filter-tab">Travel</button>
+      </nav>
+
+      <section class="notification-list">
+        <div class="notification-group">
+          <h3>TODAY, 17 JUNE</h3>
+          <div class="notification-item received">
+            <div class="notification-avatar"></div>
+            <div class="notification-content">
+              <span class="notification-title">Received from Anna<svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="12"
+                height="12"
+                viewBox="0 0 24 24"
+              >
+                <path fill="#ff6600"
+                  d="M8 8c-1.1 1.1-2 2.9-2 4 0 2.6 3.4 6 6 6s6-3.4 6-6-3.4-6-6-6c-1.1 0-2.9.9-4 2"
+                /></svg></span>
+              <span class="notification-amount green">+$110</span>
+              <span class="notification-details">Debit •• 4385</span>
+              <span class="notification-amount-full">$4,098.12</span>
+              <span class="notification-time"
+                >17 June 2025, 17:49 · Payments</span
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="notification-group">
+          <h3>YESTERDAY, 16 JUNE</h3>
+          <div class="notification-item offer">
+            <img
+              src="./img/Earth-2--Streamline-Sharp.png"
+              class="notification-avatar offer-icon"
+            />
+            <div class="notification-content">
+              <span class="notification-title">See our limited offer!</span>
+              <span class="notification-description"
+                >Would you like to visit new countries?<br/>Maybe it's your
+                time!</span
+              >
+              <span class="notification-time"
+                >16 June 2025, 23:08 · Travel</span
+              >
+            </div>
+          </div>
+          <div class="notification-item sent">
+            <img src="./img/Transfer.png" alt="" class="notification-avatar">
+            <div class="notification-content">
+              <span class="notification-title">Sent to •• 2041</span>
+              <span class="notification-amount red">-$14.62</span>
+              <span class="notification-details">Debit •• 4385</span>
+              <span class="notification-amount-full">$3,987.5</span>
+              <span class="notification-time"
+                >16 June 2025, 06:18 · Payments</span
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="notification-group">
+          <h3>24 MARCH, 2025</h3>
+          <div class="notification-item login-alert">
+            <img src="./img/Shield.png" alt="" class="notification-avatar alert-icon">
+            <div class="notification-content">
+              <span class="notification-title">New login into account</span>
+              <span class="notification-description"
+                >You have logged in from a new location:</span
+              >
+              <span class="notification-details"
+                >iOS 28.0.1 · 109.255.84.7 · Spain</span
+              >
+              <span class="notification-time"
+                >24 March 2025, 15:44 · Security</span
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <nav class="bottom-nav">
+        <a href="#" class="nav-item"
+          ><img src="./img/Home-1--Streamline-Sharp.png" alt="" /><span
+            >Home</span
+          ></a
+        >
+        <a href="#" class="nav-item"
+          ><img
+            src="./img/Investing-And-Banking--Streamline-Sharp.png"
+            alt=""
+          /><span>Payments</span></a
+        >
+        <a href="#" class="nav-item"
+          ><img src="./img/Alarm-Clock--Streamline-Sharp.png" alt="" /><span
+            >History</span
+          ></a
+        >
+        <a href="#" class="nav-item"
+          ><img src="./img/Pie-Chart--Streamline-Sharp.png" alt="" /><span
+            >Analytics</span
+          ></a
+        >
+        <a href="#" class="nav-item"
+          ><img
+            src="./img/Chat-Two-Bubbles-Oval--Streamline-Sharp.png"
+            alt=""
+          /><span>Chats</span></a
+        >
+        
+      </nav>
+      <svg class="line" xmlns="http://www.w3.org/2000/svg" width="150" height="5.333" viewBox="0 0 131 4">
+  <line x1="0" y1="2" x2="131" y2="2" stroke="white" stroke-width="2"/>
+</svg>
+    </div>
+    
+  </body>
+</html>
